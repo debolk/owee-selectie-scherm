@@ -1,0 +1,103 @@
+<!DOCTYPE>
+<html>
+  <head>
+    <title>D.S.V. Nieuwe Delft</title>
+  </head>
+  <body>
+    <div class="container">
+
+        <a href="https://owee.debolk.nl/">
+          <div class="button">
+            <img src="Websaide%20officieal%20lowgo%20grun.png">
+            <span>Ik wil graag naar de OWee website</span>
+          </div>
+        </a>
+
+      <a href="https://website.debolk.nl/">
+        <div class="button">
+            <img src="logo.svg">
+          <span>Breng me naar de normale website</span>
+        </div>
+      </a>
+
+    </div>
+  </body>
+
+  <style>
+    @font-face {
+      font-family: 'Komika Axis';
+      src: url('KOMIKA.ttf') format('truetype');
+    }
+
+    body{
+        background-color: #0d8141;
+        background-image: url("websaide backgrownd-01.png");
+        background-size: cover;
+    }
+
+    .container{
+      position: relative;
+      height: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 30px;
+      text-align: center;
+    }
+
+    a{
+      text-decoration: none;
+    }
+
+    img{
+      height: 40%;
+    }
+
+    span{
+      display: flex;
+      vertical-align: middle;
+      height: 60%;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .button{
+      padding: 20px;
+      color: #0d8141;
+      align-items: center;
+      margin: 10px;
+      width: 30vw;
+      height: 30vw;
+      max-width: 400px;
+      max-height: 400px;
+      background-color: #f5eb22;
+      border-radius: 20px;
+      box-shadow: 0px 10px #f5eb22;
+      transition: .2s ease all;
+      position: relative;
+      top: 0px;
+      font-family: 'Komika Axis';
+    }
+
+    @media only screen and (max-width: 600px) {
+      .container {
+        font-size: 20px;
+      }
+    }
+
+    @media only screen and (max-width: 450px) {
+      img {
+        display: none;
+      }
+      span{
+        height: 100%;
+      }
+    } 
+
+    .button:hover{
+      top: 10px;
+      box-shadow: 0px 0px #f5eb22;
+    }
+  </style>
+
+</html>
